@@ -1,0 +1,23 @@
+{
+  "data_dir": "sample_data",
+  "file_pattern": "*.csv",
+  "recursive": true,
+  "encoding": "auto",
+  "columns": {
+    "datetime": "INSPECT_TIME",
+    "lot_id": "LOT_ID",
+    "mask_id": "MASK_ID",
+    "eqp_id": "COATER_ID",
+    "resist": "RESIST",
+    "defect_type": "DEFECT_TYPE",
+    "defect_count": "DEFECT_COUNT"
+  },
+  "spec": {
+    "defect_count_usl": 25
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8050,
+    "auto_open_browser": true
+  }
+}
